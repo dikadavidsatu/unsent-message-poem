@@ -1,0 +1,1 @@
+{"description":"A program that writes one original poem about the last message you never sent, for make.fun","license":"MIT","name":"unsent-message-poem","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
